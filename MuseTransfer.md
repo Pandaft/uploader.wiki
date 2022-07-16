@@ -17,6 +17,7 @@
 ## 命令行
 
 ```shell
+> uploader muse --help
 Usage: uploader muse [OPTIONS]
 
   MuseTransfer
