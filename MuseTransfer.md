@@ -48,14 +48,14 @@ from uploader import MuseUploader
 
 ```python
 upload_thread = MuseUploader(
-    client_id="___",  # client_id
-    client_key="___",  # client_key
+    client_id="___",        # client_id
+    client_key="___",       # client_key
     upload_path="./test/",  # 待上传文件或目录路径，如果是目录将上传该目录里的所有文件
-    title="untitled",  # 分享链接的标题
-    password="",  # 分享链接的密码（4位数字，默认无密码）
-    valid_days=7,  # 分享链接的有效期（默认 7 天，可选：7, 30, 365)
-    chunk_size=2097152,  # 分块大小（单位：字节，默认 2097152 字节，即 2 MB）
-    threads=5,  # 上传线程数（默认 5）
+    title="untitled",       # 分享链接的标题
+    password="",            # 分享链接的密码（4位数字，默认无密码）
+    valid_days=7,           # 分享链接的有效期（默认 7 天，可选：7, 30, 365)
+    chunk_size=2097152,     # 分块大小（单位：字节，默认 2097152 字节，即 2 MB）
+    threads=5,              # 上传线程数（默认 5）
 )
 upload_thread.start()    # 开始上传
 # upload_thread.pause()  # 暂停上传
