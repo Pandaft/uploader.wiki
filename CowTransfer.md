@@ -1,6 +1,8 @@
 # 前言
 
-`authorization` 和 `remember_mev2` 参数获取：在浏览器登录奶牛快传，按 F12 打开检查，在 `网络` 中找到类似的请求（如无请求可以刷新页面），图中红圈中的即为所需参数。
+## 参数获取
+
+`authorization` 和 `remember_mev2` 参数：在浏览器登录奶牛快传，按 F12 打开检查，在 `网络` 中找到类似的请求（如无请求可以刷新页面），图中红圈中的即为所需参数。
 
 ![args_pic](https://user-images.githubusercontent.com/80463781/179509976-29afcb11-8eb7-4205-8375-e792a86ad0f0.png)
 
@@ -50,11 +52,11 @@ upload_thread = CowUploader(
     chunk_size=2097152,     # 分块大小（单位：字节，默认 2097152 字节，即 2 MB）
     threads=5               # 上传并发数（默认 5）
 )
-upload_thread.start()    # 开始上传
-# upload_thread.pause()  # 暂停上传
-# upload_thread.work()   # 继续上传
-# upload_thread.cancel()   # 取消上传
-upload_thread.join()     # 等待完成（阻塞直至完成）
+upload_thread.start()     # 开始上传
+# upload_thread.pause()   # 暂停上传
+# upload_thread.work()    # 继续上传
+# upload_thread.cancel()  # 取消上传
+upload_thread.join()      # 等待完成（阻塞直至完成）
 print(f"链接：{upload_thread.upload_info.get('transfer_url')}\n"
       f"口令：{upload_thread.upload_info.get('transfer_code')}")
 ```
