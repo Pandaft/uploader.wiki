@@ -57,10 +57,11 @@ upload_thread = MuseUploader(
     chunk_size=2097152,     # 分块大小（单位：字节，默认 2097152 字节，即 2 MB）
     threads=5,              # 上传线程数（默认 5）
 )
-upload_thread.start()    # 开始上传
-# upload_thread.pause()  # 暂停上传
-# upload_thread.work()   # 继续上传
-upload_thread.join()     # 等待完成（阻塞直至完成）
+upload_thread.start()     # 开始上传
+# upload_thread.pause()   # 暂停上传
+# upload_thread.work()    # 继续上传
+# upload_thread.cancel()  # 取消上传
+upload_thread.join()      # 等待完成（阻塞直至完成）
 print(f"链接：{upload_thread.upload_info.get('transfer_url')}")
 ```
 
