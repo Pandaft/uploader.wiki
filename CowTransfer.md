@@ -1,4 +1,12 @@
-# 命令行
+# 前言
+
+`authorization` 和 `remember_mev2` 参数获取：在浏览器登录奶牛快传，按 F12 打开检查，在 `网络` 中找到类似的请求（如无请求可以刷新页面），图中红圈中的即为所需参数。
+
+![args_pic](https://user-images.githubusercontent.com/80463781/179509976-29afcb11-8eb7-4205-8375-e792a86ad0f0.png)
+
+# 用法
+
+## 命令行
 
 ```shell
 > uploader cow --help
@@ -19,7 +27,7 @@ Options:
   --help                Show this message and exit. 
 ```
 
-# 源码
+## 源码
 
 1. 导入此仓库中 `uploader/cowtransfer.py` 的 `CowUploader` 类：
 
@@ -45,6 +53,7 @@ upload_thread = CowUploader(
 upload_thread.start()    # 开始上传
 # upload_thread.pause()  # 暂停上传
 # upload_thread.work()   # 继续上传
+# upload_thread.cancel()   # 取消上传
 upload_thread.join()     # 等待完成（阻塞直至完成）
 print(f"链接：{upload_thread.upload_info.get('transfer_url')}\n"
       f"口令：{upload_thread.upload_info.get('transfer_code')}")
